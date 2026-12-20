@@ -1,25 +1,23 @@
-# 🎈 Blank app template
+# ⛏️ Amazon Web Scraper
 
-A simple Streamlit app template for you to modify!
+Application Streamlit qui récupère le nom et le prix d'un produit Amazon.fr
+et suit l'évolution du prix pendant la session.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Lancer en local
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+## Déployer sur Streamlit Community Cloud
 
-   ```
-   $ uv sync
-   ```
+1. Pousser ce dossier dans un dépôt GitHub.
+2. Sur Streamlit Community Cloud, choisir le dépôt et le fichier `streamlit_app.py`.
+3. Déployer. `requirements.txt` installe les dépendances.
 
-2. Run the app
+## Fichiers
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+- `streamlit_app.py` : l'application complète.
+- `requirements.txt` : les dépendances pour Streamlit Community Cloud.
+- `pyproject.toml` : les mêmes dépendances pour `uv`.
