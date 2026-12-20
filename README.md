@@ -16,6 +16,8 @@ streamlit run streamlit_app.py
 2. Sur Streamlit Community Cloud, choisir le dépôt et le fichier `streamlit_app.py`.
 3. Déployer. `requirements.txt` installe les dépendances.
 
+Application en ligne : <https://amazon-scraping-app.streamlit.app>
+
 ## Fichiers
 
 - `streamlit_app.py` : l'application complète.
