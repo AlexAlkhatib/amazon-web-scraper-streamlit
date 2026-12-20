@@ -1,1 +1,0 @@
-amazon-scraping-app.streamlit.app
